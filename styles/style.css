@@ -140,7 +140,7 @@ nav ul{
     left: 50%;
     transform: translateX(-50%);
     height: 40px;
-    width: 605px;
+    /*width: 605px;*/
     animation: drop-down 500ms forwards
 }
 
